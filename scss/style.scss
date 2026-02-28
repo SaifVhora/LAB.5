@@ -1,0 +1,23 @@
+$primary: red; 
+$piture-width: 150px;
+$picture-height: 150px;
+
+picture-size{
+    width: $picture-width;
+    height: $picture-height;
+    object-fit: cover;
+}
+body {
+    background-color: $primary;
+}
+.animal-pix {
+    height: 200px; 
+    width: 200px;
+    object-fit: cover; 
+}
+.discussion-menu {
+    @media (max-width: 767px) {
+        justify-content: center !important;
+        margin-top: 1rem;
+    }
+}

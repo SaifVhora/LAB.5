@@ -1,0 +1,20 @@
+{
+  "name": "lab5",
+  "version": "1.0.0",
+  "description": "This is Lab5 exercise ",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SaifVhora"
+  },
+  "license": "ISC",
+  "author": "Saif Vhora",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "sass-build": "sass --no-source-map scss:css"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "sass": "^1.97.3"
+  }
+}
